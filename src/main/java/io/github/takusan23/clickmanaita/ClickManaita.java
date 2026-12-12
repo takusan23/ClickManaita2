@@ -4,10 +4,11 @@ import io.github.takusan23.clickmanaita.block.ClickManaitaBlocks;
 import io.github.takusan23.clickmanaita.creativetab.ClickManaitaCreativeTab;
 import io.github.takusan23.clickmanaita.enchant.ClickManaitaEnchant;
 import io.github.takusan23.clickmanaita.item.ClickManaitaItems;
-import net.minecraftforge.common.MinecraftForge;
 import net.minecraftforge.eventbus.api.bus.BusGroup;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
+
+import java.lang.invoke.MethodHandles;
 
 @Mod(ClickManaita.MOD_ID)
 public class ClickManaita {
@@ -31,6 +32,6 @@ public class ClickManaita {
         // エンチャント（カスタムエフェクト、エフェクトコンポーネント）を登録
         ClickManaitaEnchant.register(modBusGroup);
         // プレイヤーイベント
-        MinecraftForge.EVENT_BUS.register(new ClickManaitaPlayerEvent());
+        BusGroup.DEFAULT.register(MethodHandles.lookup(), new ClickManaitaPlayerEvent());
     }
 }
