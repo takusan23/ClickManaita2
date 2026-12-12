@@ -3,7 +3,7 @@
 # References: https://github.com/MinecraftForge/MDKExamples
 
 modLoader="javafml"
-loaderVersion="[66,)"
+loaderVersion="[67,)"
 license="Apache License 2.0"
 #issueTrackerURL="https://github.com/MyOrganization/MyMod/" #optional
 #clientSideOnly=true #optional, default=false
@@ -24,13 +24,13 @@ description='''CheatMOD'''
 [[dependencies.clickmanaita]] #recommended
     modId="forge"
     mandatory=true
-    versionRange="[66,)"
+    versionRange="[67,)"
     ordering="NONE"
     side="BOTH"
 
 [[dependencies.clickmanaita]] #recommended
     modId="minecraft"
     mandatory=true
-    versionRange="[26.3,26.4,)"
+    versionRange="[26.4,27.1,)"
     ordering="NONE"
     side="BOTH"
