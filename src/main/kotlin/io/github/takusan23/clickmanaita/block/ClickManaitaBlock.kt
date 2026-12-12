@@ -1,14 +1,14 @@
 package io.github.takusan23.clickmanaita.block
 
-import net.minecraft.world.level.block.state.BlockBehaviour
-import net.minecraft.world.level.material.MapColor
-import net.minecraft.world.level.block.state.properties.NoteBlockInstrument
-import net.minecraft.core.registries.BuiltInRegistries
 import net.minecraft.core.Registry
-import net.minecraft.resources.ResourceKey
+import net.minecraft.core.registries.BuiltInRegistries
 import net.minecraft.core.registries.Registries
-import net.minecraft.world.level.block.SoundType
 import net.minecraft.resources.Identifier
+import net.minecraft.resources.ResourceKey
+import net.minecraft.world.level.block.sounds.BlockSoundSets
+import net.minecraft.world.level.block.state.BlockBehaviour
+import net.minecraft.world.level.block.state.properties.NoteBlockInstrument
+import net.minecraft.world.level.material.MapColor
 
 /** クリックまな板で追加するブロック */
 object ClickManaitaBlock {
@@ -30,22 +30,22 @@ object ClickManaitaBlock {
     private val KEY_CLICKMANAITA_EMERALD_BLOCK = ResourceKey.create(Registries.BLOCK, ID_CLICKMANAITA_EMERALD_BLOCK)
 
     /** 木製。2個増える */
-    val CLICKMANAITA_WOOD_BLOCK = ClickManaitaBaseBlock(BlockBehaviour.Properties.of().mapColor(MapColor.WOOD).instrument(NoteBlockInstrument.BASS).strength(2.5F).sound(SoundType.WOOD).ignitedByLava().setId(KEY_CLICKMANAITA_WOOD_BLOCK), 2)
+    val CLICKMANAITA_WOOD_BLOCK = ClickManaitaBaseBlock(BlockBehaviour.Properties.of().mapColor(MapColor.WOOD).instrument(NoteBlockInstrument.BASS).strength(2.5F).sound(BlockSoundSets.WOOD).ignitedByLava().setId(KEY_CLICKMANAITA_WOOD_BLOCK), 2)
 
     /** 石製。4個増える */
     val CLICKMANAITA_STONE_BLOCK = ClickManaitaBaseBlock(BlockBehaviour.Properties.of().mapColor(MapColor.STONE).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(1.5F, 6.0F).setId(KEY_CLICKMANAITA_STONE_BLOCK), 4)
 
     /** 鉄製。8個増える */
-    val CLICKMANAITA_IRON_BLOCK = ClickManaitaBaseBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).instrument(NoteBlockInstrument.IRON_XYLOPHONE).requiresCorrectToolForDrops().strength(5.0F, 6.0F).sound(SoundType.METAL).setId(KEY_CLICKMANAITA_IRON_BLOCK), 8)
+    val CLICKMANAITA_IRON_BLOCK = ClickManaitaBaseBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).instrument(NoteBlockInstrument.IRON_XYLOPHONE).requiresCorrectToolForDrops().strength(5.0F, 6.0F).sound(BlockSoundSets.METAL).setId(KEY_CLICKMANAITA_IRON_BLOCK), 8)
 
     /** 金製。16個増える */
-    val CLICKMANAITA_GOLD_BLOCK = ClickManaitaBaseBlock(BlockBehaviour.Properties.of().mapColor(MapColor.GOLD).instrument(NoteBlockInstrument.BELL).requiresCorrectToolForDrops().strength(3.0F, 6.0F).sound(SoundType.METAL).setId(KEY_CLICKMANAITA_GOLD_BLOCK), 16)
+    val CLICKMANAITA_GOLD_BLOCK = ClickManaitaBaseBlock(BlockBehaviour.Properties.of().mapColor(MapColor.GOLD).instrument(NoteBlockInstrument.BELL).requiresCorrectToolForDrops().strength(3.0F, 6.0F).sound(BlockSoundSets.METAL).setId(KEY_CLICKMANAITA_GOLD_BLOCK), 16)
 
     /** ダイヤ製。32個増える */
-    val CLICKMANAITA_DIAMOND_BLOCK = ClickManaitaBaseBlock(BlockBehaviour.Properties.of().mapColor(MapColor.DIAMOND).requiresCorrectToolForDrops().strength(5.0F, 6.0F).sound(SoundType.METAL).setId(KEY_CLICKMANAITA_DIAMOND_BLOCK), 32)
+    val CLICKMANAITA_DIAMOND_BLOCK = ClickManaitaBaseBlock(BlockBehaviour.Properties.of().mapColor(MapColor.DIAMOND).requiresCorrectToolForDrops().strength(5.0F, 6.0F).sound(BlockSoundSets.METAL).setId(KEY_CLICKMANAITA_DIAMOND_BLOCK), 32)
 
     /** エメラルド製。64個増える */
-    val CLICKMANAITA_EMERALD_BLOCK = ClickManaitaBaseBlock(BlockBehaviour.Properties.of().mapColor(MapColor.EMERALD).instrument(NoteBlockInstrument.BIT).requiresCorrectToolForDrops().strength(5.0F, 6.0F).sound(SoundType.METAL).setId(KEY_CLICKMANAITA_EMERALD_BLOCK), 64)
+    val CLICKMANAITA_EMERALD_BLOCK = ClickManaitaBaseBlock(BlockBehaviour.Properties.of().mapColor(MapColor.EMERALD).instrument(NoteBlockInstrument.BIT).requiresCorrectToolForDrops().strength(5.0F, 6.0F).sound(BlockSoundSets.METAL).setId(KEY_CLICKMANAITA_EMERALD_BLOCK), 64)
 
     /** ブロックを登録する */
     fun register() {

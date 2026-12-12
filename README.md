@@ -1,5 +1,5 @@
 # クリックまな板
-26.3 のFabricがリリースされたのでクリックまな板対応しました。  
+26.4 のFabricがリリースされたのでクリックまな板対応しました。  
 
 ![Imgur](https://imgur.com/YHFDbjG.png)
 
@@ -14,12 +14,12 @@
         - https://www.curseforge.com/minecraft/mc-mods/clickmanaita/files
     - Fabric API
         - https://www.curseforge.com/minecraft/mc-mods/fabric-api/files
-          - `fabric-api-0.161.0+26.3` 以降
-    - Fabric Language Kotlin 26.3 版
+          - `fabric-api-0.169.3+26.4` 以降
+    - Fabric Language Kotlin 26.4 版
         - このMODはKotlinという言語で書かれているためこのファイルが他のFabric製MODとは違い必要になります。
         - https://www.curseforge.com/minecraft/mc-mods/fabric-language-kotlin/files
-          - `fabric-language-kotlin-1.14.1+kotlin.2.4.20` 以降
-- Minecarft Lancher で起動構成を fabric-loader-26.3 に変更します
+          - `fabric-language-kotlin-1.14.4+kotlin.2.5.0` 以降
+- Minecarft Lancher で起動構成を fabric-loader-26.4 に変更します
 - あとは楽しんで
 
 ## 開発者向け
@@ -43,10 +43,10 @@ IDEA と Kotlin でできている。
   - JDK のディストリビューションにこだわりがある場合は別にこれじゃなくてもいいです
 
 ### 実行方法
-- このリポジトリをクローンして、ブランチ：26.3-fabricをチェックアウトします。
-- IDEA右上のFileからProject Structureを選択して、JDKのバージョンを 21 にします。
+- このリポジトリをクローンして、ブランチ：26.4-fabricをチェックアウトします。
+- IDEA右上のFileからProject Structureを選択して、JDKのバージョンを 25 にします。
    - これでできるはずなんだけど、できない場合は下も試して
-- IDEAの設定を開き、Build,Execution,Deployment > Build Tools > Gradle へ進み、Gradle JVM を 21 にします。
+- IDEAの設定を開き、Build,Execution,Deployment > Build Tools > Gradle へ進み、Gradle JVM を 25 にします。
 - できたら`IDEA`の右上？にいる`Gradle`を押して、`Sync`ボタンを押します。これ
 
 ![Imgur](https://imgur.com/0ra6jbW.png)  
